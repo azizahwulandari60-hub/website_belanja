@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Toko Online</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Toko Online 🛒</h1>
+    <nav>
+        <a href="index.html">Produk</a>
+        <a href="keranjang.html">
+            Keranjang (<span id="jumlah">0</span>)
+        </a>
+    </nav>
+</header>
+
+<h2 style="text-align:center;">Daftar Produk</h2>
+
+<div class="container">
+
+    <div class="produk">
+        <img src="id-11134207-7qul4-lji8u272djc203.jpg">
+        <h3>jilbab</h3>
+        <p>Rp 20.000</p>
+        <button onclick="tambahKeranjang('jilbab',20000)">Beli</button>
+    </div>
+
+    <div class="produk">
+        <img src="f0b65343409a4b871c3bb2721ec7a649.jpg">
+        <h3>Tas</h3>
+        <p>Rp 150.000</p>
+        <button onclick="tambahKeranjang('Tas',150000)">Beli</button>
+    </div>
+
+    <div class="produk">
+        <img src="a0f6e02703f105e5e608c332fc91b3cf.jpg">
+        <h3>baju</h3>
+        <p>Rp 300.000</p>
+        <button onclick="tambahKeranjang('baju',300000)">Beli</button>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+<script>
+updateJumlah();
+</script>
+
+</body>
+</html>
